@@ -1,6 +1,6 @@
 # Hi there, I'm Martin Nzau (Monsiu)
 
-**I ship complete products, not just code.** Full-stack, mobile & smart-contract developer based in **Nairobi, Kenya**, available worldwide.
+**I ship complete products, not just code.** Full-stack, mobile & web developer based in **Nairobi, Kenya**, available worldwide.
 
 <!-- Profile card is generated statically by .github/workflows/profile-summary-cards.yml (no Vercel rate limits). -->
 <p align="center">
